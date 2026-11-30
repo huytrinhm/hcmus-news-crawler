@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-11-30 03:05:54.669262+07:00**_
+_Last update: **2026-11-30 13:58:23.916812+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -86,11 +86,11 @@ _Last update: **2026-11-30 03:05:54.669262+07:00**_
 - 08/11/2026: [KHAI MẠC CHUỖI HOẠT ĐỘNG HỘI NGHỊ KHOA HỌC LẦN THỨ 15](https://hcmus.edu.vn/khai-mac-chuoi-hoat-dong-hoi-nghi-khoa-hoc-lan-thu-15/)
 
 ## Các thông báo về Khảo thí
+ - 30/11/2026: [Thông báo SV đánh giá môn học - GV HK1/2026-2027 (Chương trình đại trà Chính quy)](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/984-thong-bao-sv-danh-gia-mon-h-c-gv-hk1-2026-2027-chuong-trinh-d-i-tra-chinh-quy)
  - 17/11/2026: [Thông báo SV đánh giá môn học - GV HK1/2026-2027 (Chương trình đề án)](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/978-thong-bao-sv-danh-gia-mon-h-c-gv-hk1-2026-2027-chuong-trinh-d-an)
  - 07/11/2026: [SẮP ĐẾN KỲ THI GIỮA KỲ – NHỮNG LƯU Ý DÀNH CHO SINH VIÊN](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/977-s-p-d-n-ky-thi-gi-a-ky-nh-ng-luu-y-danh-cho-sinh-vien)
  - 06/11/2026: [Thông báo thay đổi phòng thi HK1/26-27 CTDA tại NVC](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/976-thong-bao-thay-d-i-phong-thi-hk1-26-27-ctda-t-i-nvc)
  - 05/11/2026: [Thông báo thu thập thông tin việc học việc làm của SVTN_đợt tháng 8,9,10 năm 2026](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/975-thong-bao-thu-th-p-thong-tin-vi-c-h-c-vi-c-lam-c-a-svtn-d-t-thang-8-9-10-nam-2026)
- - 26/10/2026: [Thông báo sinh viên đánh giá khóa học đối với sinh viên năm cuối ĐHCQ khóa 2023](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/974-thong-bao-sinh-vien-danh-gia-khoa-h-c-d-i-v-i-sinh-vien-nam-cu-i-dhcq-khoa-2023)
 
 ***
 
