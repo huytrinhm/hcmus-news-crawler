@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-11-30 13:58:23.916812+07:00**_
+_Last update: **2026-12-01 08:25:13.150986+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -62,6 +62,7 @@ _Last update: **2026-11-30 13:58:23.916812+07:00**_
  - 19-11-2026: [Tổng kết Buổi giới thiệu về các chương trình học bổng trường Đại học Quốc gia Seoul (Hàn Quốc) dành cho Sinh viên Việt Nam](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17676)
 
 ## CTSV
+ - 30/11/2026: [Chương trình Học bổng Báo Giác ngộ 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-bao-giac-ngo-2026)
  - 27/11/2026: [NGHỆ THUẬT NÓI “KHÔNG” VỚI NGƯỜI KHÁC ĐỂ BẢO VỆ SỨC KHỎE TINH THẦN CHO CHÍNH MÌNH](https://ctsv.hcmus.edu.vn/news/nghe-thuat-noi-khong-voi-nguoi-khac-de-bao-ve-suc-khoe-tinh-than-cho-chinh-minh)
  - 26/11/2026: [Thông báo phát thuốc tẩy giun cho người học đợt 2 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-phat-thuoc-tay-giun-cho-nguoi-hoc-dot-2-nam-2026)
  - 23/11/2026: [Thông báo tuyển bổ sung cho chương trình học bổng Christina Noble Education Programme dành cho sinh viên năm cuối hệ đại học chính quy năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/thong-bao-tuyen-bo-sung-cho-chuong-trinh-hoc-bong-christina-noble-education-programme-danh-cho-sinh-vien-nam-cuoi-he-dai-hoc-chinh-quy-nam-hoc-2026-20)
@@ -71,7 +72,6 @@ _Last update: **2026-11-30 13:58:23.916812+07:00**_
  - 17/11/2026: [Thông báo kết quả chính thức Điểm rèn luyện sinh viên HK3/2025-2026 (CTĐA)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-chinh-thuc-diem-ren-luyen-sinh-vien-hk3-2025-2026-ctda)
  - 16/11/2026: [CUỘC SỐNG Ý NGHĨA HƠN KHI CHÚNG TA CÓ ƯỚC MƠ VÀ MỤC ĐÍCH SỐNG](https://ctsv.hcmus.edu.vn/news/cuoc-song-y-nghia-hon-khi-chung-ta-co-uoc-mo-va-muc-dich-song)
  - 16/11/2026: [Quyết định về việc ban hành Quy định công tác khen thưởng, kỷ luật sinh viên](https://ctsv.hcmus.edu.vn/news/quyet-dinh-ve-viec-ban-hanh-quy-dinh-cong-tac-khen-thuong-ky-luat-sinh-vien-09-11-2026)
- - 13/11/2026: [CHƯƠNG TRÌNH HỌC BỔNG AMCHAM NĂM 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-amcham-nam-2026)
 
 ## Thông tin dành cho sinh viên
 - 26/11/2026: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
