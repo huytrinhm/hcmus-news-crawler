@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-01 08:25:13.150986+07:00**_
+_Last update: **2026-12-02 08:36:49.210079+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -50,6 +50,7 @@ _Last update: **2026-12-01 08:25:13.150986+07:00**_
  - 06/09/2021: [CTĐA – Hỗ trợ về nghiên cứu khoa học](https://www.ctda.hcmus.edu.vn/vi/2021/09/ctda-ho-tro-ve-nghien-cuu-khoa-hoc/)
 
 ## FIT
+ - 1-12-2026: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17701)
  - 27-11-2026: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17696)
  - 26-11-2026: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17695)
  - 26-11-2026: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17694)
@@ -59,9 +60,10 @@ _Last update: **2026-12-01 08:25:13.150986+07:00**_
  - 19-11-2026: [Đăng ký tham gia Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17680)
  - 19-11-2026: [Chúc mừng nhóm Sinh viên APCS có công bố trên Hội nghị uy tín rank B và nhận được giải thưởng Best Paper Runner-up Award của PRICAI năm 2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17679)
  - 19-11-2026: [Đào tạo AI: Xây dựng tư duy để làm chủ công nghệ](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17677)
- - 19-11-2026: [Tổng kết Buổi giới thiệu về các chương trình học bổng trường Đại học Quốc gia Seoul (Hàn Quốc) dành cho Sinh viên Việt Nam](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17676)
 
 ## CTSV
+ - 01/12/2026: [Chương trình học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-toan-phan-cho-hoc-sinh-sinh-vien-co-hoan-canh-dac-biet-kho-khan-khuyet-tat-nam-hoc-2026-2027)
+ - 01/12/2026: [Quy định về Học bổng Tinh hoa Khoa học](https://ctsv.hcmus.edu.vn/news/quy-dinh-ve-hoc-bong-tinh-hoa-khoa-hoc)
  - 30/11/2026: [Chương trình Học bổng Báo Giác ngộ 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-bao-giac-ngo-2026)
  - 27/11/2026: [NGHỆ THUẬT NÓI “KHÔNG” VỚI NGƯỜI KHÁC ĐỂ BẢO VỆ SỨC KHỎE TINH THẦN CHO CHÍNH MÌNH](https://ctsv.hcmus.edu.vn/news/nghe-thuat-noi-khong-voi-nguoi-khac-de-bao-ve-suc-khoe-tinh-than-cho-chinh-minh)
  - 26/11/2026: [Thông báo phát thuốc tẩy giun cho người học đợt 2 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-phat-thuoc-tay-giun-cho-nguoi-hoc-dot-2-nam-2026)
@@ -70,8 +72,6 @@ _Last update: **2026-12-01 08:25:13.150986+07:00**_
  - 20/11/2026: [[TUYỂN DỤNG] PHÒNG VIỄN THÔNG, TIN HỌC VÀ CƠ YẾU TUYỂN CHỌN SINH VIÊN THAM GIA VÀO CÔNG AN NHÂN DÂN NĂM 2026](https://ctsv.hcmus.edu.vn/news/tuyen-dung-phong-vien-thong-tin-hoc-va-co-yeu-tuyen-chon-sinh-vien-tham-gia-vao-cong-an-nhan-dan-nam-2026)
  - 17/11/2026: [Thông báo danh sách sinh viên đã tham gia Sinh hoạt công dân – sinh viên đầu năm (Chuyên đề A), năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/thong-bao-danh-sach-sinh-vien-da-tham-gia-sinh-hoat-cong-dan-sinh-vien-dau-nam-chuyen-de-a-nam-hoc-2026-2027)
  - 17/11/2026: [Thông báo kết quả chính thức Điểm rèn luyện sinh viên HK3/2025-2026 (CTĐA)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-chinh-thuc-diem-ren-luyen-sinh-vien-hk3-2025-2026-ctda)
- - 16/11/2026: [CUỘC SỐNG Ý NGHĨA HƠN KHI CHÚNG TA CÓ ƯỚC MƠ VÀ MỤC ĐÍCH SỐNG](https://ctsv.hcmus.edu.vn/news/cuoc-song-y-nghia-hon-khi-chung-ta-co-uoc-mo-va-muc-dich-song)
- - 16/11/2026: [Quyết định về việc ban hành Quy định công tác khen thưởng, kỷ luật sinh viên](https://ctsv.hcmus.edu.vn/news/quyet-dinh-ve-viec-ban-hanh-quy-dinh-cong-tac-khen-thuong-ky-luat-sinh-vien-09-11-2026)
 
 ## Thông tin dành cho sinh viên
 - 26/11/2026: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
@@ -94,11 +94,11 @@ _Last update: **2026-12-01 08:25:13.150986+07:00**_
 
 ***
 
+ - 21/11/2026: [Lịch thi cuối kỳ HK1/26-27 CT đề án các Khoa (Cập nhật 01/12)](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/979-li-ch-thi-cuo-i-ky-hk1-26-27-ct-de-a-n-ca-c-khoa)
  - 27/11/2026: [Lịch thi cuối kỳ HK1/26-27 hệ đào tạo từ xa](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/983-l-ch-thi-cu-i-ky-hk1-26-27-h-dao-t-o-t-xa)
  - 26/10/2026: [Lịch thi cuối kỳ sớm HK1/26-27 các môn thi sớm tại LT và NVC (Cập nhật 25/11)](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/973-l-ch-thi-cu-i-ky-s-m-hk1-26-27-cac-mon-thi-s-m-t-i-lt-va-nvc)
  - 21/11/2026: [Lịch thi cuối kỳ HK1/26-27 CT đề án khoa Hóa](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/981-li-ch-thi-cuo-i-ky-hk1-26-27-ct-de-a-n-khoa-ho-a)
  - 21/11/2026: [Lịch thi cuối kỳ HK1/26-27 CT đề án khoa CNTT](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/980-li-ch-thi-cuo-i-ky-hk1-26-27-ct-de-a-n-khoa-cntt)
- - 21/11/2026: [Lịch thi cuối kỳ HK1/26-27 CT đề án các Khoa](https://ktdbcl.hcmus.edu.vn/index.php/cong-tac-kh-o-thi/l-ch-thi-h-c-ky/979-li-ch-thi-cuo-i-ky-hk1-26-27-ct-de-a-n-ca-c-khoa)
 
 ***
 
