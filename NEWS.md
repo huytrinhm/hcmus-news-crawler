@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-05 13:41:53.991895+07:00**_
+_Last update: **2026-12-06 03:02:02.143441+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -74,16 +74,6 @@ _Last update: **2026-12-05 13:41:53.991895+07:00**_
  - 20/11/2026: [[TUYỂN DỤNG] PHÒNG VIỄN THÔNG, TIN HỌC VÀ CƠ YẾU TUYỂN CHỌN SINH VIÊN THAM GIA VÀO CÔNG AN NHÂN DÂN NĂM 2026](https://ctsv.hcmus.edu.vn/news/tuyen-dung-phong-vien-thong-tin-hoc-va-co-yeu-tuyen-chon-sinh-vien-tham-gia-vao-cong-an-nhan-dan-nam-2026)
 
 ## Thông tin dành cho sinh viên
-- 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
-- 26/11/2026: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
-- 19/11/2026: [Thông báo chuyển tiền Học bổng khuyến khích HK2/2025-2026 dành cho sinh viên Đại học Chính quy (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-chuyen-tien-hoc-bong-khuyen-khich-hk2-2025-2026-danh-cho-sinh-vien-dai-hoc-chinh-quy-chuong-trinh-chuan/)
-- 18/11/2026: [Thông báo đánh giá môn học dành cho sinh viên chương trình đề án](https://hcmus.edu.vn/thong-bao-danh-gia-mon-hoc-danh-cho-sinh-vien-chuong-trinh-de-an/)
-- 17/11/2026: [Thông báo kết quả chính thức Điểm rèn luyện sinh viên HK3/2025-2026 (CTĐA)](https://hcmus.edu.vn/thong-bao-ket-qua-chinh-thuc-diem-ren-luyen-sinh-vien-hk3-2025-2026-ctda/)
-- 13/11/2026: [Thông báo kiểm tra và cập nhật thông tin Căn cước công dân đối với sinh viên đã được công bố danh sách tốt nghiệp tháng 9 năm 2026](https://hcmus.edu.vn/thong-bao-kiem-tra-va-cap-nhat-thong-tin-can-cuoc-cong-dan-doi-voi-sinh-vien-da-duoc-cong-bo-danh-sach-tot-nghiep-thang-9-nam-2026/)
-- 12/11/2026: [Thông báo nghỉ học ngày văn hóa Việt Nam 24/11/2026](https://hcmus.edu.vn/thong-bao-nghi-hoc-ngay-van-hoa-viet-nam-24-11-2026/)
-- 12/11/2026: [Quyết định 50/2026/QĐ-TTg của Thủ tướng về tín dụng đối với học sinh, sinh viên](https://hcmus.edu.vn/quyet-dinh-50-2026-qd-ttg-cua-thu-tuong-ve-tin-dung-doi-voi-hoc-sinh-sinh-vien/)
-- 11/11/2026: [Quy chế đào tạo trình độ đại học năm 2026](https://hcmus.edu.vn/quy-che-dao-tao-trinh-do-dai-hoc-nam-2026/)
-- 10/11/2026: [Thông báo kết quả chính thức học bổng khuyến khích học tập HK2/2025-2026 (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-ket-qua-chinh-thuc-hoc-bong-khuyen-khich-hoc-tap-hk2-2025-2026-chuong-trinh-chuan/)
 
 ## Các thông báo về Khảo thí
  - 30/11/2026: [Thông báo SV đánh giá môn học - GV HK1/2026-2027 (Chương trình đại trà Chính quy)](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/984-thong-bao-sv-danh-gia-mon-h-c-gv-hk1-2026-2027-chuong-trinh-d-i-tra-chinh-quy)
