@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-07 13:58:12.755655+07:00**_
+_Last update: **2026-12-08 08:31:45.950341+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -62,6 +62,9 @@ _Last update: **2026-12-07 13:58:12.755655+07:00**_
  - 20-11-2026: [Thông báo lịch thi lớp bổ túc kiến thức ngành Khoa học máy tính, Hệ thống thông tin, Trí tuệ nhân tạo khoá tháng 8/2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17686)
 
 ## CTSV
+ - 08/12/2026: [Thông báo kết quả dự kiến cấp học bổng năm học 2025-2026 cho sinh viên các ngành khoa học cơ bản khó tuyển](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-cap-hoc-bong-nam-hoc-2025-2026-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-kho-tuyen)
+ - 08/12/2026: [Thông báo tổ chức Chương trình Workshop “Đủ nắng hoa sẽ nở”](https://ctsv.hcmus.edu.vn/news/thong-bao-to-chuc-chuong-trinh-workshop-du-nang-hoa-se-no)
+ - 07/12/2026: [Thông báo đăng ký cơ sở khám chữa bệnh bảo hiểm y tế năm 2027 (đối với sinh viên có nhu cầu thay đổi nơi KCB ban đầu)](https://ctsv.hcmus.edu.vn/news/thong-bao-dang-ky-co-so-kham-chua-benh-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-co-nhu-cau-thay-doi-noi-kcb-ban-dau)
  - 04/12/2026: [Chương trình Học bổng do Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh tài trợ năm 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-do-ngan-hang-tmcp-phat-trien-thanh-pho-ho-chi-minh-tai-tro-nam-2026)
  - 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://ctsv.hcmus.edu.vn/news/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026)
  - 01/12/2026: [Chương trình học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-toan-phan-cho-hoc-sinh-sinh-vien-co-hoan-canh-dac-biet-kho-khan-khuyet-tat-nam-hoc-2026-2027)
@@ -69,9 +72,6 @@ _Last update: **2026-12-07 13:58:12.755655+07:00**_
  - 30/11/2026: [Chương trình Học bổng Báo Giác ngộ 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-bao-giac-ngo-2026)
  - 27/11/2026: [NGHỆ THUẬT NÓI “KHÔNG” VỚI NGƯỜI KHÁC ĐỂ BẢO VỆ SỨC KHỎE TINH THẦN CHO CHÍNH MÌNH](https://ctsv.hcmus.edu.vn/news/nghe-thuat-noi-khong-voi-nguoi-khac-de-bao-ve-suc-khoe-tinh-than-cho-chinh-minh)
  - 26/11/2026: [Thông báo phát thuốc tẩy giun cho người học đợt 2 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-phat-thuoc-tay-giun-cho-nguoi-hoc-dot-2-nam-2026)
- - 23/11/2026: [Thông báo tuyển bổ sung cho chương trình học bổng Christina Noble Education Programme dành cho sinh viên năm cuối hệ đại học chính quy năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/thong-bao-tuyen-bo-sung-cho-chuong-trinh-hoc-bong-christina-noble-education-programme-danh-cho-sinh-vien-nam-cuoi-he-dai-hoc-chinh-quy-nam-hoc-2026-20)
- - 21/11/2026: [Thông báo về việc tổ chức khám sức khỏe định kỳ cho sinh viên đợt 3 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-ve-viec-to-chuc-kham-suc-khoe-dinh-ky-cho-sinh-vien-dot-3-nam-2026)
- - 20/11/2026: [[TUYỂN DỤNG] PHÒNG VIỄN THÔNG, TIN HỌC VÀ CƠ YẾU TUYỂN CHỌN SINH VIÊN THAM GIA VÀO CÔNG AN NHÂN DÂN NĂM 2026](https://ctsv.hcmus.edu.vn/news/tuyen-dung-phong-vien-thong-tin-hoc-va-co-yeu-tuyen-chon-sinh-vien-tham-gia-vao-cong-an-nhan-dan-nam-2026)
 
 ## Thông tin dành cho sinh viên
 - 07/12/2026: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
