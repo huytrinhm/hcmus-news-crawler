@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-13 19:18:55.987153+07:00**_
+_Last update: **2026-12-14 14:28:09.389913+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -50,6 +50,7 @@ _Last update: **2026-12-13 19:18:55.987153+07:00**_
  - 06/09/2021: [CTĐA – Hỗ trợ về nghiên cứu khoa học](https://www.ctda.hcmus.edu.vn/vi/2021/09/ctda-ho-tro-ve-nghien-cuu-khoa-hoc/)
 
 ## FIT
+ - 14-12-2026: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17719)
  - 11-12-2026: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17717)
  - 9-12-2026: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17713)
  - 4-12-2026: [🌼 12 năm đồng hành cùng Vietnam Education Fund - Tiếp sức ước mơ sinh viên khoa Công nghệ thông tin](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17705)
@@ -59,9 +60,9 @@ _Last update: **2026-12-13 19:18:55.987153+07:00**_
  - 27-11-2026: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17696)
  - 26-11-2026: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17695)
  - 26-11-2026: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17694)
- - 25-11-2026: [Đăng ký tham gia Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17685)
 
 ## CTSV
+ - 14/12/2026: [Thông báo gia hạn thời gian đóng bảo hiểm y tế năm 2027 đối với sinh viên khóa 2025 trở về trước](https://ctsv.hcmus.edu.vn/news/thong-bao-gia-han-thoi-gian-dong-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-khoa-2025-tro-ve-truoc)
  - 10/12/2026: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an)
  - 10/12/2026: [CHƯƠNG TRÌNH HỌC BỔNG SAU ĐẠI HỌC NĂM 2026 DO TẬP ĐOÀN CT GROUP TÀI TRỢ](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-sau-dai-hoc-nam-2026-do-tap-doan-ct-group-tai-tro)
  - 08/12/2026: [TRẮC ẨN VỚI CHÍNH MÌNH: MẢNH ĐẤT LÀNH NUÔI DƯỠNG SỨC KHỎE TINH THẦN](https://ctsv.hcmus.edu.vn/news/trac-an-voi-chinh-minh-manh-dat-lanh-nuoi-duong-suc-khoe-tinh-than)
@@ -71,7 +72,6 @@ _Last update: **2026-12-13 19:18:55.987153+07:00**_
  - 07/12/2026: [Thông báo đăng ký cơ sở khám chữa bệnh bảo hiểm y tế năm 2027 (đối với sinh viên có nhu cầu thay đổi nơi KCB ban đầu)](https://ctsv.hcmus.edu.vn/news/thong-bao-dang-ky-co-so-kham-chua-benh-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-co-nhu-cau-thay-doi-noi-kcb-ban-dau)
  - 04/12/2026: [Chương trình Học bổng do Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh tài trợ năm 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-do-ngan-hang-tmcp-phat-trien-thanh-pho-ho-chi-minh-tai-tro-nam-2026)
  - 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://ctsv.hcmus.edu.vn/news/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026)
- - 01/12/2026: [Chương trình học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-toan-phan-cho-hoc-sinh-sinh-vien-co-hoan-canh-dac-biet-kho-khan-khuyet-tat-nam-hoc-2026-2027)
 
 ## Thông tin dành cho sinh viên
 - 11/12/2026: [Chương trình đào tạo Khóa 2026 (chương trình Tiên tiến và Tăng cường tiếng Anh)](https://hcmus.edu.vn/chuong-trinh-dao-tao-khoa-2026-chuong-trinh-tang-cuong-tieng-anh/)
