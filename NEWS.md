@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-14 14:28:09.389913+07:00**_
+_Last update: **2026-12-15 16:43:12.187149+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -14,6 +14,8 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
  - 22/09/2023: [[CTĐA] Kế hoạch mở học phần năm học 2023-2024 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2023/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2023-2024-du-kien/)
 
 ### Giáo vụ
+ - 15/12/2026: [[CTĐA] Thông báo đăng ký học phần HK2/2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-dang-ky-hoc-phan-hk2-2026-2027/)
+ - 15/12/2026: [[CTĐA] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp bảo vệ tháng 07/2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-bao-ve-thang-07-2027/)
  - 19/11/2026: [Thông báo điều kiện đăng ký thực hiện đề tài tốt nghiệp (Khóa luận tốt nghiệp, Thực tập tốt nghiệp, Thực tập dự án tốt nghiệp) từ HK1/2627](https://www.ctda.hcmus.edu.vn/vi/2026/11/thong-bao-v-v-dieu-kien-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-luan-tot-nghiep-thuc-tap-tot-nghiep-thuc-tap-du-an-tot-nghiep-tu-hk1-2627/)
  - 11/11/2026: [[CTĐA] Thông báo đăng ký thực hiện đề tài tốt nghiệp (bảo vệ tháng 07/2027) trên hệ thống Khoa](https://www.ctda.hcmus.edu.vn/vi/2026/11/ctda-thong-bao-dang-ky-thuc-hien-de-tai-tot-nghiep-bao-ve-thang-07-2027/)
  - 19/10/2026: [Thông báo về việc thay đổi địa chỉ email tiếp nhận và hỗ trợ các vấn đề liên quan đến đề tài tốt nghiệp](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-ve-viec-thay-doi-dia-chi-email-tiep-nhan-va-ho-tro-cac-van-de-lien-quan-den-de-tai-tot-nghiep/)
@@ -22,8 +24,6 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
  - 28/09/2026: [[CTĐA] – DSSV chính thức thực hiện đề tài tốt nghiệp Khóa 2022 (bảo vệ 04/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-dssv-chinh-thuc-thuc-hien-de-tai-tot-nghiep-khoa-2022-bao-ve-04-2027/)
  - 25/09/2026: [Thông báo phúc khảo HK3/2526](https://www.ctda.hcmus.edu.vn/vi/2026/09/thong-bao-phuc-khao-hk3-2526/)
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
- - 08/09/2026: [[CTĐA] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2022 (bảo vệ tháng 04/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-2022-bao-ve-thang-04-2027/)
- - 08/09/2026: [[CTĐA] Thông báo nộp file đề tài tốt nghiệp KLTN/ TTTN SAU bảo vệ khóa 2022 (bảo vệ tháng 08/2026)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-thong-bao-nop-file-de-tai-tot-nghiep-sau-bao-ve-khoa-2022-dot-1-bao-ve-thang-08-2026/)
 
 ### Trợ lí sinh viên
  - 30/10/2026: [Thông báo lịch cố vấn học tập học kỳ 1, năm học 2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-lich-co-van-hoc-tap-hoc-ky-1-nam-hoc-2026-2027/)
@@ -50,6 +50,7 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
  - 06/09/2021: [CTĐA – Hỗ trợ về nghiên cứu khoa học](https://www.ctda.hcmus.edu.vn/vi/2021/09/ctda-ho-tro-ve-nghien-cuu-khoa-hoc/)
 
 ## FIT
+ - 15-12-2026: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17720)
  - 14-12-2026: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17719)
  - 11-12-2026: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17717)
  - 9-12-2026: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17713)
@@ -59,7 +60,6 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
  - 1-12-2026: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17701)
  - 27-11-2026: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17696)
  - 26-11-2026: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17695)
- - 26-11-2026: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17694)
 
 ## CTSV
  - 14/12/2026: [Thông báo gia hạn thời gian đóng bảo hiểm y tế năm 2027 đối với sinh viên khóa 2025 trở về trước](https://ctsv.hcmus.edu.vn/news/thong-bao-gia-han-thoi-gian-dong-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-khoa-2025-tro-ve-truoc)
@@ -74,6 +74,8 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
  - 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://ctsv.hcmus.edu.vn/news/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026)
 
 ## Thông tin dành cho sinh viên
+- 15/12/2026: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
+- 15/12/2026: [Tra cứu kết quả xét tốt nghiệp đợt 4 (tháng 12/2026)](https://hcmus.edu.vn/tra-cuu-ket-qua-xet-tot-nghiep-dot-4-thang-12-2026/)
 - 11/12/2026: [Chương trình đào tạo Khóa 2026 (chương trình Tiên tiến và Tăng cường tiếng Anh)](https://hcmus.edu.vn/chuong-trinh-dao-tao-khoa-2026-chuong-trinh-tang-cuong-tieng-anh/)
 - 10/12/2026: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://hcmus.edu.vn/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an/)
 - 10/12/2026: [THÔNG BÁO LỄ TRAO GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
@@ -82,8 +84,6 @@ _Last update: **2026-12-14 14:28:09.389913+07:00**_
 - 03/12/2026: [THÔNG BÁO KẾT QUẢ GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-ket-qua-giai-thuong-le-van-thoi-2026/)
 - 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
 - 26/11/2026: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
-- 19/11/2026: [Thông báo chuyển tiền Học bổng khuyến khích HK2/2025-2026 dành cho sinh viên Đại học Chính quy (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-chuyen-tien-hoc-bong-khuyen-khich-hk2-2025-2026-danh-cho-sinh-vien-dai-hoc-chinh-quy-chuong-trinh-chuan/)
-- 18/11/2026: [Thông báo đánh giá môn học dành cho sinh viên chương trình đề án](https://hcmus.edu.vn/thong-bao-danh-gia-mon-hoc-danh-cho-sinh-vien-chuong-trinh-de-an/)
 
 ## Các thông báo về Khảo thí
  - 30/11/2026: [Thông báo SV đánh giá môn học - GV HK1/2026-2027 (Chương trình đại trà Chính quy)](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/984-thong-bao-sv-danh-gia-mon-h-c-gv-hk1-2026-2027-chuong-trinh-d-i-tra-chinh-quy)
