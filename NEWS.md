@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-18 04:53:26.779507+07:00**_
+_Last update: **2026-12-18 11:30:54.472501+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -14,6 +14,7 @@ _Last update: **2026-12-18 04:53:26.779507+07:00**_
  - 22/09/2023: [[CTĐA] Kế hoạch mở học phần năm học 2023-2024 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2023/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2023-2024-du-kien/)
 
 ### Giáo vụ
+ - 18/12/2026: [[CTĐA] Thông báo seminar định hướng đề tài nghiên cứu khoa học cho sinh viên](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-seminar-dinh-huong-de-tai-nghien-cuu-khoa-hoc-cho-sinh-vien/)
  - 17/12/2026: [[CTĐA] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp đợt bảo vệ tháng 03/2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-nop-bao-cao-tien-do-thuc-hien-de-tai-tot-nghiep-dot-bao-ve-thang-03-2027/)
  - 16/12/2026: [[CTĐA] Lịch thi chi tiết cuối kỳ HK1/2627](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-lich-thi-chi-tiet-cuoi-ky-hk1-2627/)
  - 15/12/2026: [[CTĐA] Thông báo đăng ký học phần HK2/2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-dang-ky-hoc-phan-hk2-2026-2027/)
@@ -23,7 +24,6 @@ _Last update: **2026-12-18 04:53:26.779507+07:00**_
  - 19/10/2026: [Thông báo về việc thay đổi địa chỉ email tiếp nhận và hỗ trợ các vấn đề liên quan đến đề tài tốt nghiệp](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-ve-viec-thay-doi-dia-chi-email-tiep-nhan-va-ho-tro-cac-van-de-lien-quan-den-de-tai-tot-nghiep/)
  - 19/10/2026: [[CTĐA] Thông báo nộp đề cương đề tài tốt nghiệp Khóa 2022 (bảo vệ tháng 03/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/10/ctda-thong-bao-nop-de-cuong-de-tai-tot-nghiep-khoa-2023-bao-ve-thang-03-2027/)
  - 16/10/2026: [Thông báo đăng ký học phần Khóa luận, Thực tập và Thực tập dự án tốt nghiệp (bảo vệ 07-08/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-dang-ky-hoc-phan-khoa-luan-thuc-tap-va-thuc-tap-du-an-tot-nghiep-dot-2-nam-2026-bao-ve-07-08-2027/)
- - 28/09/2026: [[CTĐA] – DSSV chính thức thực hiện đề tài tốt nghiệp Khóa 2022 (bảo vệ 04/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-dssv-chinh-thuc-thuc-hien-de-tai-tot-nghiep-khoa-2022-bao-ve-04-2027/)
 
 ### Trợ lí sinh viên
  - 30/10/2026: [Thông báo lịch cố vấn học tập học kỳ 1, năm học 2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-lich-co-van-hoc-tap-hoc-ky-1-nam-hoc-2026-2027/)
