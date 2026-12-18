@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-18 11:30:54.472501+07:00**_
+_Last update: **2026-12-18 19:12:29.849657+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -62,6 +62,7 @@ _Last update: **2026-12-18 11:30:54.472501+07:00**_
  - 27-11-2026: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17696)
 
 ## CTSV
+ - 18/12/2026: [Hướng dẫn V.v đánh giá kết quả rèn luyện sinh viên](https://ctsv.hcmus.edu.vn/news/huong-dan-v-v-danh-gia-ket-qua-ren-luyen-sinh-vien)
  - 14/12/2026: [Thông báo gia hạn thời gian đóng bảo hiểm y tế năm 2027 đối với sinh viên khóa 2025 trở về trước](https://ctsv.hcmus.edu.vn/news/thong-bao-gia-han-thoi-gian-dong-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-khoa-2025-tro-ve-truoc)
  - 10/12/2026: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an)
  - 10/12/2026: [CHƯƠNG TRÌNH HỌC BỔNG SAU ĐẠI HỌC NĂM 2026 DO TẬP ĐOÀN CT GROUP TÀI TRỢ](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-sau-dai-hoc-nam-2026-do-tap-doan-ct-group-tai-tro)
@@ -71,7 +72,6 @@ _Last update: **2026-12-18 11:30:54.472501+07:00**_
  - 08/12/2026: [Thông báo tổ chức Chương trình Workshop “Đủ nắng hoa sẽ nở”](https://ctsv.hcmus.edu.vn/news/thong-bao-to-chuc-chuong-trinh-workshop-du-nang-hoa-se-no)
  - 07/12/2026: [Thông báo đăng ký cơ sở khám chữa bệnh bảo hiểm y tế năm 2027 (đối với sinh viên có nhu cầu thay đổi nơi KCB ban đầu)](https://ctsv.hcmus.edu.vn/news/thong-bao-dang-ky-co-so-kham-chua-benh-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-co-nhu-cau-thay-doi-noi-kcb-ban-dau)
  - 04/12/2026: [Chương trình Học bổng do Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh tài trợ năm 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-do-ngan-hang-tmcp-phat-trien-thanh-pho-ho-chi-minh-tai-tro-nam-2026)
- - 02/12/2026: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://ctsv.hcmus.edu.vn/news/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026)
 
 ## Thông tin dành cho sinh viên
 - 15/12/2026: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
