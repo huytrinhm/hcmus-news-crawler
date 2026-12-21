@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-21 04:14:58.845775+07:00**_
+_Last update: **2026-12-21 11:39:50.122856+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -50,6 +50,7 @@ _Last update: **2026-12-21 04:14:58.845775+07:00**_
  - 06/09/2021: [CTĐA – Hỗ trợ về nghiên cứu khoa học](https://www.ctda.hcmus.edu.vn/vi/2021/09/ctda-ho-tro-ve-nghien-cuu-khoa-hoc/)
 
 ## FIT
+ - 21-12-2026: [Thời khóa biểu có phòng các lớp Học phần 1 Khóa 36/2026 - bắt đầu học 21/12/2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17728)
  - 15-12-2026: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17722)
  - 15-12-2026: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17720)
  - 14-12-2026: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17719)
@@ -59,10 +60,11 @@ _Last update: **2026-12-21 04:14:58.845775+07:00**_
  - 3-12-2026: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17704)
  - 3-12-2026: [Tổ chức khóa đào tạo ngắn hạn “Agentic AI Engineering for Software Systems” (Khóa rút gọn)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17703)
  - 1-12-2026: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17701)
- - 27-11-2026: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17696)
 
 ## CTSV
- - 18/12/2026: [Hướng dẫn V.v đánh giá kết quả rèn luyện sinh viên](https://ctsv.hcmus.edu.vn/news/huong-dan-v-v-danh-gia-ket-qua-ren-luyen-sinh-vien)
+ - 21/12/2026: [Thông báo làm bài thu hoạch Sinh hoạt công dân – sinh viên đầu năm, năm học 2026-2027 (Chuyên đề A)](https://ctsv.hcmus.edu.vn/news/thong-bao-lam-bai-thu-hoach-sinh-hoat-cong-dan-sinh-vien-dau-nam-nam-hoc-2026-2027-chuyen-de-a)
+ - 21/12/2026: [Thông báo về việc kết quả sinh viên vay vốn theo chương trình “ACB đồng hành cùng sinh viên ĐHQG-HCM” học kỳ 1 năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/thong-bao-ve-viec-ket-qua-sinh-vien-vay-von-theo-chuong-trinh-acb-dong-hanh-cung-sinh-vien-dhqg-hcm-hoc-ky-1-nam-hoc-2026-2027)
+ - 18/12/2026: [Hướng dẫn đánh giá kết quả rèn luyện sinh viên](https://ctsv.hcmus.edu.vn/news/huong-dan-v-v-danh-gia-ket-qua-ren-luyen-sinh-vien)
  - 14/12/2026: [Thông báo gia hạn thời gian đóng bảo hiểm y tế năm 2027 đối với sinh viên khóa 2025 trở về trước](https://ctsv.hcmus.edu.vn/news/thong-bao-gia-han-thoi-gian-dong-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-khoa-2025-tro-ve-truoc)
  - 10/12/2026: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an)
  - 10/12/2026: [CHƯƠNG TRÌNH HỌC BỔNG SAU ĐẠI HỌC NĂM 2026 DO TẬP ĐOÀN CT GROUP TÀI TRỢ](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-sau-dai-hoc-nam-2026-do-tap-doan-ct-group-tai-tro)
@@ -70,8 +72,6 @@ _Last update: **2026-12-21 04:14:58.845775+07:00**_
  - 08/12/2026: [Thông báo chương trình học bổng Sau Đại học do Ngân hàng LPBank tài trợ đợt 2 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-chuong-trinh-hoc-bong-sau-dai-hoc-do-ngan-hang-lpbank-tai-tro-dot-2-nam-2026)
  - 08/12/2026: [Thông báo kết quả dự kiến cấp học bổng năm học 2025-2026 cho sinh viên các ngành khoa học cơ bản khó tuyển](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-cap-hoc-bong-nam-hoc-2025-2026-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-kho-tuyen)
  - 08/12/2026: [Thông báo tổ chức Chương trình Workshop “Đủ nắng hoa sẽ nở”](https://ctsv.hcmus.edu.vn/news/thong-bao-to-chuc-chuong-trinh-workshop-du-nang-hoa-se-no)
- - 07/12/2026: [Thông báo đăng ký cơ sở khám chữa bệnh bảo hiểm y tế năm 2027 (đối với sinh viên có nhu cầu thay đổi nơi KCB ban đầu)](https://ctsv.hcmus.edu.vn/news/thong-bao-dang-ky-co-so-kham-chua-benh-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-co-nhu-cau-thay-doi-noi-kcb-ban-dau)
- - 04/12/2026: [Chương trình Học bổng do Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh tài trợ năm 2026](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-do-ngan-hang-tmcp-phat-trien-thanh-pho-ho-chi-minh-tai-tro-nam-2026)
 
 ## Thông tin dành cho sinh viên
 - 15/12/2026: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
