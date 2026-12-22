@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-22 07:11:45.363645+07:00**_
+_Last update: **2026-12-22 20:40:39.271333+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -62,6 +62,7 @@ _Last update: **2026-12-22 07:11:45.363645+07:00**_
  - 3-12-2026: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17704)
 
 ## CTSV
+ - 22/12/2026: [Sinh viên Trường Đại học Khoa học tự nhiên, ĐHQG-HCM đạt giải Khuyến khích Hội thi tìm hiểu pháp luật về phòng, chống ma túy](https://ctsv.hcmus.edu.vn/news/sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-dat-giai-khuyen-khich-hoi-thi-tim-hieu-phap-luat-ve-phong-chong-ma-tuy)
  - 21/12/2026: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-hoc-bong-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd)
  - 21/12/2026: [Thông báo làm bài thu hoạch Sinh hoạt công dân – sinh viên đầu năm, năm học 2026-2027 (Chuyên đề A)](https://ctsv.hcmus.edu.vn/news/thong-bao-lam-bai-thu-hoach-sinh-hoat-cong-dan-sinh-vien-dau-nam-nam-hoc-2026-2027-chuyen-de-a)
  - 21/12/2026: [Thông báo về việc kết quả sinh viên vay vốn theo chương trình “ACB đồng hành cùng sinh viên ĐHQG-HCM” học kỳ 1 năm học 2026-2027](https://ctsv.hcmus.edu.vn/news/thong-bao-ve-viec-ket-qua-sinh-vien-vay-von-theo-chuong-trinh-acb-dong-hanh-cung-sinh-vien-dhqg-hcm-hoc-ky-1-nam-hoc-2026-2027)
@@ -71,7 +72,6 @@ _Last update: **2026-12-22 07:11:45.363645+07:00**_
  - 10/12/2026: [CHƯƠNG TRÌNH HỌC BỔNG SAU ĐẠI HỌC NĂM 2026 DO TẬP ĐOÀN CT GROUP TÀI TRỢ](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-sau-dai-hoc-nam-2026-do-tap-doan-ct-group-tai-tro)
  - 08/12/2026: [TRẮC ẨN VỚI CHÍNH MÌNH: MẢNH ĐẤT LÀNH NUÔI DƯỠNG SỨC KHỎE TINH THẦN](https://ctsv.hcmus.edu.vn/news/trac-an-voi-chinh-minh-manh-dat-lanh-nuoi-duong-suc-khoe-tinh-than)
  - 08/12/2026: [Thông báo chương trình học bổng Sau Đại học do Ngân hàng LPBank tài trợ đợt 2 năm 2026](https://ctsv.hcmus.edu.vn/news/thong-bao-chuong-trinh-hoc-bong-sau-dai-hoc-do-ngan-hang-lpbank-tai-tro-dot-2-nam-2026)
- - 08/12/2026: [Thông báo kết quả dự kiến cấp học bổng năm học 2025-2026 cho sinh viên các ngành khoa học cơ bản khó tuyển](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-cap-hoc-bong-nam-hoc-2025-2026-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-kho-tuyen)
 
 ## Thông tin dành cho sinh viên
 - 21/12/2026: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://hcmus.edu.vn/thong-bao-ket-qua-xet-duyet-hoc-bong-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd-cp/)
