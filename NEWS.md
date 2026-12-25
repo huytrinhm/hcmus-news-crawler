@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-25 20:17:40.095662+07:00**_
+_Last update: **2026-12-26 05:34:59.478877+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
