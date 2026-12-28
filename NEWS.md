@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-28 12:19:36.872171+07:00**_
+_Last update: **2026-12-28 22:51:47.248247+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -62,6 +62,8 @@ _Last update: **2026-12-28 12:19:36.872171+07:00**_
  - 9-12-2026: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17713)
 
 ## CTSV
+ - 28/12/2026: [Thông báo tuyển dụng - Bệnh viện Đại học Y Dược Buôn Ma Thuột](https://ctsv.hcmus.edu.vn/news/thong-bao-tuyen-dung-benh-vien-dai-hoc-y-duoc-buon-ma-thuot)
+ - 28/12/2026: [Thông báo về việc triển khai thực hiện Quyết định số 50/2026/QĐ-TTg về tín dụng đối với học sinh, sinh viên](https://ctsv.hcmus.edu.vn/news/thong-bao-ve-viec-trien-khai-thuc-hien-quyet-dinh-so-50-2026-qd-ttg-ve-tin-dung-doi-voi-hoc-sinh-sinh-vien)
  - 28/12/2026: [Hướng dẫn hoạt động và minh chứng đánh giá kết quả rèn luyện của sinh viên](https://ctsv.hcmus.edu.vn/news/huong-dan-hoat-dong-va-minh-chung-danh-gia-ket-qua-ren-luyen-cua-sinh-vien)
  - 22/12/2026: [Sinh viên Trường Đại học Khoa học tự nhiên, ĐHQG-HCM đạt giải Khuyến khích Hội thi tìm hiểu pháp luật về phòng, chống ma túy](https://ctsv.hcmus.edu.vn/news/sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-dat-giai-khuyen-khich-hoi-thi-tim-hieu-phap-luat-ve-phong-chong-ma-tuy)
  - 21/12/2026: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-hoc-bong-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd)
@@ -70,10 +72,9 @@ _Last update: **2026-12-28 12:19:36.872171+07:00**_
  - 18/12/2026: [Hướng dẫn đánh giá kết quả rèn luyện sinh viên](https://ctsv.hcmus.edu.vn/news/huong-dan-v-v-danh-gia-ket-qua-ren-luyen-sinh-vien)
  - 14/12/2026: [Thông báo gia hạn thời gian đóng bảo hiểm y tế năm 2027 đối với sinh viên khóa 2025 trở về trước](https://ctsv.hcmus.edu.vn/news/thong-bao-gia-han-thoi-gian-dong-bao-hiem-y-te-nam-2027-doi-voi-sinh-vien-khoa-2025-tro-ve-truoc)
  - 10/12/2026: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://ctsv.hcmus.edu.vn/news/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an)
- - 10/12/2026: [CHƯƠNG TRÌNH HỌC BỔNG SAU ĐẠI HỌC NĂM 2026 DO TẬP ĐOÀN CT GROUP TÀI TRỢ](https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-sau-dai-hoc-nam-2026-do-tap-doan-ct-group-tai-tro)
- - 08/12/2026: [TRẮC ẨN VỚI CHÍNH MÌNH: MẢNH ĐẤT LÀNH NUÔI DƯỠNG SỨC KHỎE TINH THẦN](https://ctsv.hcmus.edu.vn/news/trac-an-voi-chinh-minh-manh-dat-lanh-nuoi-duong-suc-khoe-tinh-than)
 
 ## Thông tin dành cho sinh viên
+- 28/12/2026: [Thông báo tuyển dụng – Bệnh viện Đại học Y Dược Buôn Ma Thuột](https://hcmus.edu.vn/thong-bao-tuyen-dung-benh-vien-dai-hoc-y-duoc-buon-ma-thuot/)
 - 27/12/2026: [Thông báo nghỉ Tết Dương lịch năm 2027 đối với sinh viên trình độ đại học hệ chính quy ](https://hcmus.edu.vn/thong-bao-nghi-tet-duong-lich-nam-2027-doi-voi-sinh-vien-trinh-do-dai-hoc-he-chinh-quy/)
 - 21/12/2026: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://hcmus.edu.vn/thong-bao-ket-qua-xet-duyet-hoc-bong-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd-cp/)
 - 15/12/2026: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
@@ -83,7 +84,6 @@ _Last update: **2026-12-28 12:19:36.872171+07:00**_
 - 10/12/2026: [THÔNG BÁO VV ĐỀ XUẤT NHIỆM VỤ PHÁT TRIỂN CÔNG NGHỆ CHIẾN LƯỢC TẠI THÀNH PHỐ ĐỒNG NAI](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
 - 09/12/2026: [Hướng dẫn áp dụng Quy chế đào tạo đại học năm 2026 đối với sinh viên Khóa 2025 về trước](https://hcmus.edu.vn/huong-dan-ap-dung-quy-che-dao-tao-dai-hoc-nam-2026-doi-voi-sinh-vien-khoa-2025-ve-truoc/)
 - 07/12/2026: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
-- 03/12/2026: [THÔNG BÁO KẾT QUẢ GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-ket-qua-giai-thuong-le-van-thoi-2026/)
 
 ## Các thông báo về Khảo thí
  - 30/11/2026: [Thông báo SV đánh giá môn học - GV HK1/2026-2027 (Chương trình đại trà Chính quy)](https://ktdbcl.hcmus.edu.vn/index.php/thong-bao/984-thong-bao-sv-danh-gia-mon-h-c-gv-hk1-2026-2027-chuong-trinh-d-i-tra-chinh-quy)
