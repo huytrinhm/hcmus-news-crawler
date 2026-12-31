@@ -1,5 +1,5 @@
 # All news
-_Last update: **2026-12-31 06:23:13.958597+07:00**_
+_Last update: **2026-12-31 12:31:25.429644+07:00**_
 ## CTDA
 ### Kế hoạch học tập
  - 15/09/2026: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
@@ -50,6 +50,7 @@ _Last update: **2026-12-31 06:23:13.958597+07:00**_
  - 06/09/2021: [CTĐA – Hỗ trợ về nghiên cứu khoa học](https://www.ctda.hcmus.edu.vn/vi/2021/09/ctda-ho-tro-ve-nghien-cuu-khoa-hoc/)
 
 ## FIT
+ - 31-12-2026: [APCS kỷ niệm 20 năm: Tiên phong đổi mới, vươn tới tầm cao mới](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17736)
  - 27-12-2026: [Khoa Công nghệ thông tin tuyển dụng vị trí Chuyên viên](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17735)
  - 23-12-2026: [[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17732)
  - 21-12-2026: [[CQ] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 1 (bảo vệ tháng 3/2027)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17731)
@@ -59,7 +60,6 @@ _Last update: **2026-12-31 06:23:13.958597+07:00**_
  - 15-12-2026: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17720)
  - 14-12-2026: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17719)
  - 11-12-2026: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17717)
- - 9-12-2026: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&newsid=17713)
 
 ## CTSV
  - 28/12/2026: [Thông báo tuyển dụng - Bệnh viện Đại học Y Dược Buôn Ma Thuột](https://ctsv.hcmus.edu.vn/news/thong-bao-tuyen-dung-benh-vien-dai-hoc-y-duoc-buon-ma-thuot)
